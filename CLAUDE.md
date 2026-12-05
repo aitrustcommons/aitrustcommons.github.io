@@ -5,7 +5,7 @@ The public site at aitrustcommons.org. Rebuilt in Nov 2026 under task #624. The 
 ## Stack
 
 - Astro 7, static output, every version pinned exactly in package.json, lockfile committed.
-- Hosted on Cloudflare (Worker `aitrustcommons`, files only) since Dec 5, 2026. A push publishes nothing: after pushing, run `scripts/publish.sh`, which builds the last commit and uploads `dist/` (config in `wrangler.jsonc`, key in `~/.secrets/cloudflare/websites.env`). The old GitHub Pages workflow (`.github/workflows/deploy.yml`) is disabled and Pages is off.
+- Hosted on Cloudflare (Worker `aitrustcommons`, files only) since Dec 5, 2026. A push publishes nothing: after pushing, run `scripts/publish.sh`, which builds the last commit and uploads `dist/` (config in `wrangler.jsonc`, key in `~/.secrets/cloudflare/websites.env`). The old GitHub Pages workflow (`.github/workflows/deploy.yml`) is disabled, and this repo no longer claims aitrustcommons.org on GitHub. GitHub doesn't allow turning Pages off for an org's `.github.io` repo, so the last GitHub build (Nov 26) may still show at aitrustcommons.github.io until it is unpublished in Settings, Pages; its canonical tags point to aitrustcommons.org.
 - `public/_headers` sets the https-only header and UTF-8 labels for the text and Markdown copies. `public/.assetsignore` keeps `CNAME` off the site.
 - No CSS library. `src/styles/global.css` holds the colors as tokens taken from the governance picture.
 - Fonts (Inter, Space Grotesk) are self-hosted through Astro's Fonts API.
