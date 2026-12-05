@@ -1,0 +1,13 @@
+// aitrustcommons.org on Cloudflare: the built site (dist/), files only, no code.
+// Publish with scripts/publish.sh: it builds the last commit and uploads dist/.
+// The domain is attached in Cloudflare, not listed here.
+{
+  "name": "aitrustcommons",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  },
+  "workers_dev": true,
+  "preview_urls": false
+}

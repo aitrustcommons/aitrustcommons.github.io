@@ -1,0 +1,9 @@
+# Response headers on Cloudflare (this file is read, not served).
+/*
+  Strict-Transport-Security: max-age=31556952
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+
+/*.md
+  Content-Type: text/markdown; charset=utf-8
